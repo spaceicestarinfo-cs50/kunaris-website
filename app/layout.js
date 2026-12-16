@@ -5,8 +5,9 @@ import "./globals.css";
 import { headers } from "next/headers";
 export default async function RootLayout({children}) {
   const path = (await headers()).get("x-site-path") || "/";
-  const lang = path.startsWith("/fr/") || path === "/fr" ? "fr-CA" : path.startsWith("/zh/") || path === "/zh" ? "zh-Hans" : "en-CA";
-  const showFooter = path !== "/connect" && path !== "/connect/";
+  const isConnect = path === "/connect" || path === "/connect/";
+  const lang = isConnect ? "zh-Hans" : path.startsWith("/fr/") || path === "/fr" ? "fr-CA" : path.startsWith("/zh/") || path === "/zh" ? "zh-Hans" : "en-CA";
+  const showFooter = true;
   const locale = lang === "fr-CA" ? "fr" : lang === "zh-Hans" ? "zh" : "en";
   return <html lang={lang}><body className={showFooter ? "kfHasFooter" : undefined}>{children}{showFooter && <SiteEmailFooter locale={locale} path={path}/>}</body></html>;
 }
