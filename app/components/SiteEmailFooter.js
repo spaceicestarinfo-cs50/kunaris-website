@@ -21,6 +21,7 @@ const COPY = {
   ],
 };
 
+const OFFICE = {en:["Telephone","Office Address"],fr:["Téléphone","Adresse du bureau"],zh:["联系电话","办公地址"]};
 export default function SiteEmailFooter(){
   const [target, setTarget] = useState(null);
   const [locale, setLocale] = useState("en");
@@ -45,6 +46,10 @@ export default function SiteEmailFooter(){
           <a href={`mailto:${email}`}>{email}</a>
         </div>
       ))}
+      <div style={{gridColumn:"1 / -1",whiteSpace:"normal",fontSize:12,lineHeight:1.65,marginTop:8,maxWidth:420}}>
+        <div>{OFFICE[locale][0]}: <a href="tel:+15065010069">+1 (506) 501-0069</a></div>
+        <div>{OFFICE[locale][1]}: <a href="https://www.google.com/maps/search/?api=1&query=12+avenue+Ben-Martin%2C+Saint-Basile%2C+NB+E7C+1E4%2C+Canada" target="_blank" rel="noopener noreferrer">Centre Maillet, Bureau 312, 12 avenue Ben-Martin, Saint-Basile, NB E7C 1E4, Canada</a></div>
+      </div>
     </div>,
     target
   );

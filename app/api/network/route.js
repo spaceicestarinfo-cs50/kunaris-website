@@ -15,8 +15,8 @@ export async function POST(req){
   const now=Date.now();for(const [k,v] of recent)if(now-v.start>600000)recent.delete(k);
   const ip=req.headers.get("x-forwarded-for")?.split(",")[0]?.trim()||"unknown";const entry=recent.get(ip)||{start:now,count:0};if(entry.count>=5||recent.size>=10000)return reply(429);entry.count++;recent.set(ip,entry);
   if(!process.env.RESEND_API_KEY)return reply(503);
-  const text=Object.entries(labels).map(([k,l])=>`${l}：${values[k]||"未填写"}`).join("\n")+"\n隐私同意：已同意专业联系用途及第三方邮件处理";
-  const result=await fetch("https://api.resend.com/emails",{method:"POST",headers:{Authorization:`Bearer ${process.env.RESEND_API_KEY}`,"Content-Type":"application/json"},body:JSON.stringify({from:"Kunaris Network <network@kunaris.ca>",to:["info@kunaris.ca"],subject:"[Kunaris Professional Network] 新人才合作登记",reply_to:values.email,text}),signal:AbortSignal.timeout(12000)});
+  const text=Object.entries(labels).map(([k,l])=>`${l}：${values[k]||"未填写"}`).join("\n")+"\n隐私同意：已同意专业联系用途及可能在加拿大境外处理";
+  const result=await fetch("https://api.resend.com/emails",{method:"POST",headers:{Authorization:`Bearer ${process.env.RESEND_API_KEY}`,"Content-Type":"application/json"},body:JSON.stringify({from:"Kunaris Network <network@kunaris.ca>",to:["info@kunaris.ca"],subject:"Kunaris · 坤瑞｜国际文化艺术及体育交流意向",reply_to:values.email,text}),signal:AbortSignal.timeout(12000)});
   if(!result.ok)return reply(502);const sent=await result.json();return sent.id?reply(200,true):reply(502);
  }catch{return reply(500);}
 }
