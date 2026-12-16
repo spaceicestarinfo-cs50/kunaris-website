@@ -1,0 +1,31 @@
+/* New footer is isolated from the legacy global footer rules. */
+body.kfHasFooter :is(footer:not(.kunarisFooter)){display:none!important}
+body .kunarisFooter{display:block!important;box-sizing:border-box;width:100%;padding:0!important;margin:0!important;border-top:1px solid #dce6e1;background:#f8faf7;color:#24585c;font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.6;text-align:left;overflow:hidden}
+.kunarisFooter *{box-sizing:border-box;min-width:0}
+.kunarisFooter a{color:inherit;text-decoration:none;overflow-wrap:anywhere}
+.kunarisFooter a:hover{text-decoration:underline;text-underline-offset:3px}
+.kunarisFooter a:focus-visible{outline:2px solid #24585c;outline-offset:3px}
+.kunarisFooter .kfTop{max-width:1320px;margin:auto;padding:32px 28px 20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:start}
+.kunarisFooter .kfBrand{text-align:center;padding:0 12px}
+.kunarisFooter .kfBrand img{display:block;width:220px;max-width:100%;height:70px;object-fit:contain;margin:0 auto 8px}
+.kunarisFooter .kfBrand strong{display:block;font-size:16px;line-height:1.45;font-weight:650}
+.kunarisFooter .kfBrand .kfChinese{color:#947748;font-size:21px;margin-bottom:4px}
+.kunarisFooter .kfBrand p{font-size:13px;line-height:1.6;margin:8px 0;color:#486b69;font-style:italic}
+.kunarisFooter .kfOffice,.kunarisFooter .kfEmail{border-left:1px solid #d6c29b;padding-left:26px}
+.kunarisFooter .kfDetail{display:flex;gap:11px;align-items:flex-start;margin-bottom:13px}
+.kunarisFooter .kfDetail svg{flex:0 0 25px;color:#477c7c;margin-top:2px}
+.kunarisFooter h2{font:650 16px/1.45 system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;color:#24585c;margin:0 0 4px;padding:0;letter-spacing:normal}
+.kunarisFooter .kfOffice a{font-size:14px;color:#385b5b}
+.kunarisFooter .kfEmailRows{display:grid;gap:8px}
+.kunarisFooter .kfEmailRows>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:4px 0;border-bottom:1px solid #e1e8e2}
+.kunarisFooter .kfEmailRows a{font-weight:600;font-size:14px;white-space:normal}
+.kunarisFooter .kfWave{height:75px;background:url('/kunaris-footer-wave.webp') center center/100% 100% no-repeat;opacity:.78}
+.kunarisFooter .kfBottom{max-width:1320px;margin:auto;padding:12px 28px 20px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.kunarisFooter .kfNav,.kunarisFooter .kfMeta,.kunarisFooter .kfLegal,.kunarisFooter .kfLanguages{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.kunarisFooter .kfNav a{font-size:13px;font-weight:550}
+.kunarisFooter .kfNav a+a{border-left:1px solid #d6c29b;padding-left:14px}
+.kunarisFooter .kfMeta{font-size:12px;color:#486b69}
+.kunarisFooter .kfLanguages a[aria-current]{font-weight:700;color:#24585c;text-decoration:underline;text-underline-offset:4px}
+.kunarisFooter .kfMeta small{font-size:11px}
+@media(max-width:1050px){.kunarisFooter .kfTop{grid-template-columns:1fr 1fr;gap:22px}.kunarisFooter .kfEmail{grid-column:1/-1;border-left:0;border-top:1px solid #d6c29b;padding:16px 0 0}.kunarisFooter .kfEmailRows{max-width:560px}.kunarisFooter .kfEmailRows>div{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.kunarisFooter .kfTop{grid-template-columns:1fr;padding:24px 20px 12px;gap:18px}.kunarisFooter .kfOffice,.kunarisFooter .kfEmail{border-left:0;border-top:1px solid #d6c29b;padding:16px 0 0}.kunarisFooter .kfEmailRows>div{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px}.kunarisFooter .kfWave{height:48px}.kunarisFooter .kfBottom{padding:12px 20px 20px}.kunarisFooter .kfNav a+a{border:0;padding-left:0}.kunarisFooter .kfMeta{gap:10px 14px}}
