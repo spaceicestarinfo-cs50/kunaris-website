@@ -3,6 +3,7 @@ import SiteHeader from "./components/SiteHeader";
 import ExperienceSection from "./components/ExperienceSection";
 
 
+import SelectedProjects from "./components/SelectedProjects";
 import HomeServices from "./components/HomeServices";
 const Arrow=()=> <span className="menuArrow" aria-hidden="true">→</span>;
 
@@ -25,6 +26,7 @@ export default function Home(){
 <HomeServices locale="en"/>
 </div>
 
+<SelectedProjects locale="en"/>
 <ExperienceSection locale="en"/>
 
 <section id="about" className="storyFinal">
