@@ -1,4 +1,4 @@
-import SelectedProjects from "../components/SelectedProjects";
+const serviceSlugs = {"brand-digital": ["logo-design", "website-design", "app-development", "educational-games"], "video-media": ["promotional-video", "short-video", "business-storytelling", "tourism-content"], "print-promotion": ["custom-tshirts", "workwear", "event-materials", "basic-design"]};
 import { seoMetadata } from "../seo";
 export const metadata = seoMetadata("en", "/for-business", "Business Services: Branding, Digital & Media | Kunaris Education & Media", "Business Services: Branding, Digital & Media at Kunaris Education & Media. Discover our services and get in touch to discuss your goals.");
 import SiteHeader from "../components/SiteHeader";
@@ -60,9 +60,9 @@ function ServiceSection({service}){
       <div><p className="eyebrow">{service.label}</p><h2>{service.title}</h2><p className="bizIntro">{service.text}</p></div>
     </div>
     <div className="bizCapabilityGrid">
-      {service.items.map(([title,text])=><a className="bizCapabilityCard" key={title} href="/contact"><span>↗</span><h3>{title}</h3><p>{text}</p></a>)}
+      {service.items.map(([title,text],i)=><a className="bizCapabilityCard" key={title} href={"/for-business/"+serviceSlugs[service.id][i]}><span>↗</span><h3>{title}</h3><p>{text}</p></a>)}
     </div>
-    {service.id==="brand-digital"&&<SelectedProjects locale="en" category={0}/>}{service.id==="video-media"&&<SelectedProjects locale="en" category={1}/>}{service.id==="print-promotion"&&<><SelectedProjects locale="en" category={2} subset={[0,1,2]}/><SelectedProjects locale="en" category={2} subset={[3,4]}/></>}<a className="bizSectionCta" href="/contact">{service.cta} →</a>
+    <a className="bizSectionCta" href="/contact">{service.cta} →</a>
   </section>
 }
 
