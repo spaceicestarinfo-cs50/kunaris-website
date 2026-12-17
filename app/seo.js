@@ -3,6 +3,7 @@ export const siteUrl = "https://kunaris.ca";
 export const languages = { en: "en-CA", fr: "fr-CA", zh: "zh-Hans" };
 
 export function seoMetadata(locale, slug, title, description, options = {}) {
+  title = title.replace(/Kunaris 星初创意/g, "Kunaris · 坤瑞");
   const path = `${locale === "en" ? "" : `/${locale}`}${slug}` || "/";
   const url = `${siteUrl}${path}`;
   const alternatives = Object.fromEntries(

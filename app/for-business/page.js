@@ -1,5 +1,6 @@
+import SelectedProjects from "../components/SelectedProjects";
 import { seoMetadata } from "../seo";
-export const metadata = seoMetadata("en", "/for-business", "Business Services: Branding, Digital & Training | Kunaris Education & Media", "Business Services: Branding, Digital & Training at Kunaris Education & Media. Discover our services and get in touch to discuss your goals.");
+export const metadata = seoMetadata("en", "/for-business", "Business Services: Branding, Digital & Media | Kunaris Education & Media", "Business Services: Branding, Digital & Media at Kunaris Education & Media. Discover our services and get in touch to discuss your goals.");
 import SiteHeader from "../components/SiteHeader";
 const services = [
   {
@@ -50,22 +51,6 @@ const services = [
     subject:"Printing & Branded Products Inquiry",
     image:"/biz-printing.png"
   },
-  {
-    id:"training",
-    no:"04",
-    label:"TRAINING FOR YOUR TEAM",
-    title:"Build skills that move your team forward.",
-    text:"Flexible training can be shaped around your organization, team and goals — from communication to practical digital and AI skills.",
-    items:[
-      ["Corporate Language Training","French · English · Workplace communication"],
-      ["Digital Skills Training","Practical tools for everyday work"],
-      ["AI Skills Training","Responsible, useful AI workflows for teams"],
-      ["Customized Team Training","Programs tailored to your organization"],
-    ],
-    cta:"Discuss Team Training",
-    subject:"Team Training Inquiry",
-    image:"/biz-training.png"
-  },
 ];
 
 function ServiceSection({service}){
@@ -77,7 +62,7 @@ function ServiceSection({service}){
     <div className="bizCapabilityGrid">
       {service.items.map(([title,text])=><a className="bizCapabilityCard" key={title} href="/contact"><span>↗</span><h3>{title}</h3><p>{text}</p></a>)}
     </div>
-    <a className="bizSectionCta" href="/contact">{service.cta} →</a>
+    {service.id==="brand-digital"&&<SelectedProjects locale="en" category={0}/>}{service.id==="video-media"&&<SelectedProjects locale="en" category={1}/>}{service.id==="print-promotion"&&<><SelectedProjects locale="en" category={2} subset={[0,1,2]}/><SelectedProjects locale="en" category={2} subset={[3,4]}/></>}<a className="bizSectionCta" href="/contact">{service.cta} →</a>
   </section>
 }
 
@@ -88,7 +73,7 @@ export default function ForBusinessPage(){
   <section className="bizHero fyShell">
    <p className="eyebrow">FOR YOUR BUSINESS</p>
    <h1>You have an idea.<br/>We help you bring it to life.</h1>
-   <p>From brand identity and websites to apps, videos, training and branded products, Kunaris brings education, creativity and technology together to help organizations grow.</p>
+   <p>From brand identity and websites to apps, videos and branded products, Kunaris brings education, creativity and technology together to help organizations grow.</p>
    <div className="bizHeroActions"><a href="#brand-digital">Explore Services ↓</a><a href="/contact">Tell Us What You Need →</a></div>
   </section>
 
