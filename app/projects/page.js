@@ -62,7 +62,7 @@ export default function ProjectsPage(){
       </div>
     </section>
 
-    <section className="editorialClosing"><div className="fyShell"><p className="eyebrow">WORK WITH KUNARIS</p><h2>Like what you see?</h2><p>Let’s create something useful, memorable or worth sharing.</p><div><a href="/for-business">Explore Business Services →</a><a href="/contact">Start a Conversation →</a></div></div></section>
+    
 
     <footer className="subFooter"><div className="footerInner fyShell"><a href="/">← Kunaris Home</a><span>Projects &amp; Community</span><small>© {new Date().getFullYear()} Kunaris Education &amp; Media Inc.</small></div></footer>
   </main>

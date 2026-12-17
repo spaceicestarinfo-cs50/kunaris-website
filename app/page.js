@@ -1,6 +1,5 @@
 "use client";
 import SiteHeader from "./components/SiteHeader";
-import ExperienceSection from "./components/ExperienceSection";
 
 
 import HomeServices from "./components/HomeServices";
@@ -26,8 +25,9 @@ export default function Home(){
 </div>
 
 
-<ExperienceSection locale="en"/>
 
+
+<section className="homeCollab"><div className="shell homeCollabInner"><div><p className="eyebrow">COLLABORATE WITH KUNARIS</p><h2>Good stories deserve to be seen.</h2><p>We welcome local businesses, community organizations, educational institutions and tourism partners to explore interviews, local stories and cultural content together.</p><a href="/contact">Discuss a collaboration →</a></div><aside><span>PEOPLE</span><i>·</i><span>PLACES</span><i>·</i><span>CULTURE</span><i>·</i><span>STORIES</span></aside></div></section>
 <section id="about" className="storyFinal">
   <img
     className="storyArtwork"
