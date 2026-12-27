@@ -46,6 +46,16 @@ export const routes = {
     fr: ["Préparation TEF, TEFAQ et TCF en ligne", "Préparation ciblée aux examens de français : compréhension orale en groupe de quatre maximum, accompagnement individuel à l’oral et à l’écrit, préparation aux entretiens."],
     zh: ["TEF、TEFAQ、TCF法语备考｜听说读写专项辅导", "法语考试线上专项训练：听力4人小班，外教一对一口语、阅读、写作及法语面试语言辅导，可根据需要选择单项。"],
   },
+  "/for-you/french/b1-pathway": {
+    en: ["Intensive French Course from Beginner to B1", "Personalized beginner-to-B1 French learning pathway in Canada. Indicative duration of 6–8 months, small-group instruction, individual coaching and progress assessment."],
+    fr: ["Cours intensif de français de débutant à B1", "Parcours personnalisé de français au Canada, de débutant à B1 : durée indicative de 6 à 8 mois, petits groupes, accompagnement individuel et suivi des progrès."],
+    zh: ["加拿大零基础至B1法语强化课程", "参考6–8个月，结合4人核心小班、线上团体学习、个性化辅导与阶段评估，教学团队制定学习规划，逐步提升法语能力。"],
+  },
+  "/for-you/french/b2-pathway": {
+    en: ["Intensive French Course from Beginner to B2", "Structured beginner-to-B2 French learning pathway in Canada. Indicative duration of 10–12 months, small-group learning and personalized support across four skills."],
+    fr: ["Cours intensif de français de débutant à B2", "Parcours structuré de français au Canada, de débutant à B2 : durée indicative de 10 à 12 mois, petits groupes et accompagnement personnalisé pour les quatre compétences."],
+    zh: ["加拿大零基础至B2法语强化课程", "参考10–12个月，系统发展听说读写能力，由教学团队结合4人核心小班、线上团体学习及个性化辅导规划进阶路径。"],
+  },
   "/for-you/english": {
     en: ["English Courses & IELTS/CELPIP Preparation", "Explore English courses from beginner to B2, online and in-person learning options, and individual IELTS or CELPIP preparation."],
     fr: ["Cours d’anglais et préparation IELTS/CELPIP", "Découvrez les cours d’anglais du niveau débutant au B2, en ligne ou en présentiel, et la préparation individuelle aux examens IELTS et CELPIP."],

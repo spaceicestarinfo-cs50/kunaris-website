@@ -1,14 +1,15 @@
 import SiteHeader from "./SiteHeader";
 import { courses } from "./french-course-content";
+import { pathways } from "./french-pathway-content";
 import { localizedUrl, siteUrl, languages } from "../seo";
 import "./french-course-detail.css";
 
 export default function FrenchCourseDetail({ locale, course }) {
-  const d = courses[course][locale];
+  const d = (courses[course] || pathways[course])[locale];
   const prefix = locale === "en" ? "" : "/" + locale;
   const base = prefix + "/for-you/french";
   const slug = "/for-you/french/" + course;
-  const other = course === "small-group" ? "exam-preparation" : "small-group";
+  const other = { "small-group": "exam-preparation", "exam-preparation": "small-group", "b1-pathway": "b2-pathway", "b2-pathway": "exam-preparation" }[course];
   const email = "mailto:courses@kunaris.ca?subject=" + encodeURIComponent(d.inquiry);
   const schema = {
     "@context": "https://schema.org",
