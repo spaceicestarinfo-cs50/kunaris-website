@@ -1,3 +1,3 @@
-import { seoMetadata } from "../../seo";
-export const metadata = seoMetadata("en", "/for-you/english", "English Courses | Kunaris Education & Media", "English Courses at Kunaris Education & Media. Discover our services and get in touch to discuss your goals.");
+import { routeMetadata } from "../../seo";
+export const metadata = routeMetadata("en", "/for-you/english");
 export default function Layout({ children }) { return children; }

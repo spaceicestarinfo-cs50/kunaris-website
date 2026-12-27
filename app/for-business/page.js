@@ -1,6 +1,6 @@
 const serviceSlugs = {"brand-digital": ["logo-design", "website-design", "app-development", "educational-games"], "video-media": ["promotional-video", "short-video", "business-storytelling", "tourism-content"], "print-promotion": ["custom-tshirts", "workwear", "event-materials", "basic-design"]};
-import { seoMetadata } from "../seo";
-export const metadata = seoMetadata("en", "/for-business", "Business Services: Branding, Digital & Media | Kunaris Education & Media", "Business Services: Branding, Digital & Media at Kunaris Education & Media. Discover our services and get in touch to discuss your goals.");
+import { routeMetadata } from "../seo";
+export const metadata = routeMetadata("en", "/for-business");
 import SiteHeader from "../components/SiteHeader";
 const services = [
   {

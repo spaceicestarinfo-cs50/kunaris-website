@@ -1,4 +1,4 @@
-import { seoMetadata } from "../../seo";
+import { routeMetadata } from "../../seo";
 import SiteHeader from "../../components/SiteHeader";
-export const metadata = seoMetadata("zh", "/circle", "Kunaris Circle | 坤瑞合作网络", "探索中加文化艺术与体育交流的合作机会。", { noindex: true });
+export const metadata = routeMetadata("zh", "/circle");
 export default function Page(){return <main className="circlePage"><SiteHeader active="circle" locale="zh"/><section className="fyShell" style={{paddingTop:48,paddingBottom:64}}><a className="backLink" style={{fontSize:18,color:"#24585C"}} href="/zh">← 返回 Kunaris</a><div style={{maxWidth:760,margin:"32px auto",textAlign:"center",padding:"32px 20px",background:"#e2eeed",borderRadius:16,color:"#24585C"}}><p className="eyebrow" style={{fontSize:16,color:"#24585C"}}>KUNARIS CIRCLE · 坤瑞</p><h1 style={{fontSize:"clamp(26px,4vw,40px)",lineHeight:1.4}}>跨越山海，以文会友，以体育为媒。</h1><p style={{lineHeight:1.8,fontSize:22,color:"#24585C"}}>我们期待结识文化、艺术与体育领域的专业人士，共同探索中加交流与未来合作机会。</p><a href="/connect" style={{display:"inline-block",marginTop:16,padding:"12px 22px",borderRadius:8,background:"#24585C",color:"white",textDecoration:"none",fontSize:18,fontWeight:600}}>加入我们的合作网络 →</a></div><p style={{textAlign:"center",color:"#24585C",fontSize:18}}>更多学习内容、体验与会员权益，敬请期待。</p></section></main>}

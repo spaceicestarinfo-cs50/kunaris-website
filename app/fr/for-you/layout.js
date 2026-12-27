@@ -1,3 +1,3 @@
-import { seoMetadata } from "../../seo";
-export const metadata = seoMetadata("fr", "/for-you", "Langues et outils pour petites entreprises | Kunaris", "Apprenez une langue et découvrez des outils simples pour votre petite activité : menus en ligne, réservations et sites Web.");
+import { routeMetadata } from "../../seo";
+export const metadata = routeMetadata("fr", "/for-you");
 export default function Layout({ children }) { return children; }

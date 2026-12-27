@@ -1,11 +1,7 @@
+import {seoMetadata} from "../seo";
 import NetworkForm from "./NetworkForm";
 import "./network.css";
-export const metadata = {
- title: "加入我们的合作网络 | Kunaris 坤瑞",
- description: "中加文化、艺术与体育专业合作网络",
- alternates: { canonical: "https://kunaris.ca/connect" },
- robots: { index: false, follow: false }
-};
+export const metadata = seoMetadata("zh", "/connect", "加入我们的合作网络 | Kunaris · 坤瑞", "中加文化、艺术与体育专业合作网络", { noindex: true, follow: false, singleLanguage: true });
 export default function Page(){
  return <main className="knNetwork" lang="zh-Hans">
  <header className="knNetworkBrand"><a href="/zh"><img src="/kunaris-sphere.png" alt=""/><img src="/kunaris-wordmark.png" alt="Kunaris"/></a><a href="/zh/circle">返回 Kunaris Circle</a></header>
