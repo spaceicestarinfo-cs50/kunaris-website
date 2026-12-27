@@ -1,0 +1,60 @@
+/* Scoped to the new French learning pages and two overview card links. */
+.kfCourseDetail { color:#173f38; background:#f8fbf7; }
+.kfCourseHero { padding:64px 0 72px; }
+.kfCourseHeroGrid { display:grid; grid-template-columns:minmax(0,1.75fr) minmax(250px,1fr); gap:clamp(30px,6vw,90px); align-items:center; }
+.kfCourseHero h1 { font:700 clamp(36px,4.9vw,65px)/1.12 "Trebuchet MS","Segoe UI",Arial,sans-serif; letter-spacing:-.035em; margin:0 0 22px; overflow-wrap:anywhere; }
+.kfCourseIntro { font-size:clamp(17px,1.6vw,19px); line-height:1.75; color:#506e66; max-width:720px; margin:0; }
+.kfCourseSummary { background:#e6efe8; border:1px solid #9ab6a6; border-radius:24px; padding:10px 28px; }
+.kfCourseSummary>div { display:flex; flex-direction:column; gap:7px; padding:22px 0; }
+.kfCourseSummary>div+div { border-top:1px solid #97b1a6; }
+.kfCourseSummary strong { font-size:clamp(24px,2.7vw,36px); letter-spacing:-.025em; line-height:1.15; }
+.kfCourseSummary span { font-size:15px; line-height:1.4; color:#496c60; }
+.kfCourseActions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; align-items:center; }
+.kfCourseActions a { border:1px solid #619284; border-radius:999px; padding:13px 20px; color:#173f38; text-decoration:none; font-size:14px; font-weight:700; }
+.kfCourseActions a.kfCoursePrimary { background:#173f38; color:#fff; border-color:#173f38; }
+.kfCourseActions a:hover,.kfCourseActions a:focus-visible { outline:2px solid #619284; outline-offset:3px; }
+.kfCourseSection { padding:56px 0; }
+.kfCourseDetail h2 { font-size:clamp(26px,3.2vw,40px); line-height:1.18; letter-spacing:-.025em; margin:0 0 24px; }
+.kfCourseDetail h3 { font-size:20px; line-height:1.35; margin:0 0 10px; letter-spacing:0; }
+.kfCourseDetail p { overflow-wrap:anywhere; }
+.kfCourseApproach { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.kfCourseApproach.kfFour { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.kfCourseApproach article { background:#fff; border:1px solid #d2e1d8; border-radius:20px; padding:24px; }
+.kfCourseApproach article:nth-child(2n) { background:#f4f1e8; }
+.kfCourseApproach p,.kfCourseStages p,.kfCourseRelated p,.kfCourseClosing p,.kfCourseFAQ p { font-size:16px; line-height:1.7; color:#4b6b60; margin:0; }
+.kfCoursePath { background:#eaf2eb; }
+.kfCourseSectionIntro { max-width:780px; font-size:17px; line-height:1.65; margin:0 0 28px; color:#4b6b60; }
+.kfCourseStages { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
+.kfCourseStages article { padding:19px 4px; border-top:2px solid #75a291; }
+.kfCourseStages strong { display:block; font-size:27px; color:#245f51; margin-bottom:14px; }
+.kfCourseTwoCol { display:grid; grid-template-columns:1.3fr 1fr; align-items:start; gap:36px; }
+.kfCourseAudience { padding-left:23px; margin:0; }
+.kfCourseAudience li { margin:0 0 13px; color:#4b6b60; line-height:1.65; font-size:16px; }
+.kfCourseRelated { border-radius:20px; background:#f1ead9; padding:26px; }
+.kfCourseRelated a { display:inline-block; margin-top:18px; text-decoration:underline; text-underline-offset:3px; font-weight:700; color:#173f38; }
+.kfCourseFAQ { padding-top:32px; }
+.kfCourseFAQ>div { border-top:1px solid #c6d9cb; }
+.kfCourseFAQ details { border-bottom:1px solid #c6d9cb; padding:18px 0; }
+.kfCourseFAQ summary { cursor:pointer; font-weight:700; font-size:18px; line-height:1.5; }
+.kfCourseFAQ details p { margin:12px 0 0; max-width:880px; }
+.kfCourseClosing { background:#e6efe8; border-radius:22px; padding:30px; margin-bottom:60px; }
+.kfCourseClosing h2 { margin-bottom:10px; }
+.frenchPage .kfCourseOverviewLink { display:block; width:fit-content; margin:0 0 15px; padding:0; border:0; text-decoration:underline; text-underline-offset:3px; color:#245f51; font-size:14px; font-weight:700; }
+.frenchPage .kfCourseOverviewLink:hover { color:#173f38; }
+@media(max-width:850px) {
+  .kfCourseHeroGrid,.kfCourseTwoCol { grid-template-columns:1fr; gap:25px; }
+  .kfCourseHero { padding:40px 0 46px; }
+  .kfCourseStages { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .kfCourseApproach { grid-template-columns:1fr; }
+  .kfCourseSummary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; padding:8px 16px; }
+  .kfCourseSummary>div+div { border-top:0; }
+}
+@media(max-width:560px) {
+  .kfCourseHero h1 { font-size:36px; }
+  .kfCourseSummary,.kfCourseApproach.kfFour,.kfCourseStages { grid-template-columns:1fr; }
+  .kfCourseSummary>div+div { border-top:1px solid #97b1a6; }
+  .kfCourseSummary>div { padding:13px 0; }
+  .kfCourseSection { padding:38px 0; }
+  .kfCourseApproach article,.kfCourseRelated,.kfCourseClosing { padding:20px; }
+  .kfCourseDetail h2 { font-size:28px; }
+}

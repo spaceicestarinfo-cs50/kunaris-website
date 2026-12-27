@@ -36,6 +36,16 @@ export const routes = {
     fr: ["Cours de français en petits groupes et préparation TEF/TCF", "Cours en ligne en groupes de quatre au maximum, soutien en chinois, préparation TEF/TCF, parcours intensifs A1–B2 et cours en présentiel à Montréal."],
     zh: ["加拿大法语4人小班及TEF/TCF备考", "最多4人线上法语小班，中文辅助讲解，TEF/TCF备考、A1至B2强化学习路径及蒙特利尔线下课程咨询。"],
   },
+  "/for-you/french/small-group": {
+    en: ["Online French Classes for Chinese Speakers | Groups of 4", "Live Zoom French classes for Chinese-speaking learners, with a maximum of four, Chinese-language grammar support, pronunciation, interaction and a beginner-to-B2 learning path."],
+    fr: ["Cours de français en ligne pour sinophones | Groupes de 4", "Cours de français en direct sur Zoom, en groupes de quatre maximum, avec soutien en chinois, prononciation, interaction et parcours débutant à B2."],
+    zh: ["线上4人法语小班｜中外教结合·零基础至B2", "面向中文母语学习者的Zoom直播法语4人小班，中外教结合，中文辅助语法、外教听说、实时反馈与课后练习，逐步朝B2进阶。"],
+  },
+  "/for-you/french/exam-preparation": {
+    en: ["TEF, TEFAQ & TCF Exam Preparation Online", "Targeted online French exam preparation: listening in groups of up to four, one-on-one speaking, reading and writing practice, and French interview coaching."],
+    fr: ["Préparation TEF, TEFAQ et TCF en ligne", "Préparation ciblée aux examens de français : compréhension orale en groupe de quatre maximum, accompagnement individuel à l’oral et à l’écrit, préparation aux entretiens."],
+    zh: ["TEF、TEFAQ、TCF法语备考｜听说读写专项辅导", "法语考试线上专项训练：听力4人小班，外教一对一口语、阅读、写作及法语面试语言辅导，可根据需要选择单项。"],
+  },
   "/for-you/english": {
     en: ["English Courses & IELTS/CELPIP Preparation", "Explore English courses from beginner to B2, online and in-person learning options, and individual IELTS or CELPIP preparation."],
     fr: ["Cours d’anglais et préparation IELTS/CELPIP", "Découvrez les cours d’anglais du niveau débutant au B2, en ligne ou en présentiel, et la préparation individuelle aux examens IELTS et CELPIP."],
